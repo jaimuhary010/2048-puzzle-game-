@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2048 Game – Play Free Online Number Puzzle Game</title>
+<meta name="description" content="Play the free 2048 game online. Merge numbered tiles on a 4×4, 5×5 or 6×6 board, beat your best score and enjoy this classic number puzzle game on any device.">
+<!-- Replace example.com with your real domain -->
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="2048 Game – Play Free Online Number Puzzle Game">
+<meta property="og:description" content="Play 2048 online for free on 4×4, 5×5 and 6×6 boards.">
+<meta property="og:url" content="https://www.example.com/">
+<meta property="og:image" content="https://www.example.com/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="2048 Game – Play Free Online Number Puzzle Game">
+<meta name="twitter:description" content="Play 2048 online for free on 4×4, 5×5 and 6×6 boards.">
+<meta name="twitter:image" content="https://www.example.com/preview.png">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","@id":"https://www.example.com/#website","url":"https://www.example.com/","name":"2048 Game","inLanguage":"en"},
+{"@type":"WebPage","@id":"https://www.example.com/#webpage","url":"https://www.example.com/","name":"2048 Game – Play Free Online Number Puzzle Game","isPartOf":{"@id":"https://www.example.com/#website"},"inLanguage":"en"},
+{"@type":"VideoGame","@id":"https://www.example.com/#game","name":"2048 Game","url":"https://www.example.com/","description":"A free online number merging puzzle game with 4×4, 5×5 and 6×6 square boards.","genre":"Puzzle","gamePlatform":["Web browser"],"applicationCategory":"Game","playMode":"SinglePlayer","inLanguage":"en","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},
+{"@type":"Article","@id":"https://www.example.com/#article","headline":"2048 Game – Play Free Online Number Puzzle Game","mainEntityOfPage":{"@id":"https://www.example.com/#webpage"},"author":{"@type":"Organization","name":"2048 Game"},"publisher":{"@type":"Organization","name":"2048 Game"},"datePublished":"2026-12-13","dateModified":"2026-12-13","inLanguage":"en"},
+{"@type":"FAQPage","@id":"https://www.example.com/#faq","mainEntity":[
+{"@type":"Question","name":"What is the 2048 game?","acceptedAnswer":{"@type":"Answer","text":"2048 is a number puzzle game where you slide tiles on a square grid and merge matching numbers to build the 2048 tile."}},
+{"@type":"Question","name":"How do I play 2048 online?","acceptedAnswer":{"@type":"Answer","text":"Use the arrow keys or W, A, S, D on a computer, or swipe on a touch screen. Tiles with the same number merge when they collide."}},
+{"@type":"Question","name":"Is the 2048 game free?","acceptedAnswer":{"@type":"Answer","text":"Yes. The game is free to play in your browser with no download or sign-up."}},
+{"@type":"Question","name":"Can I play 2048 on my mobile phone?","acceptedAnswer":{"@type":"Answer","text":"Yes. The board fits your screen and responds to swipe gestures in all four directions."}},
+{"@type":"Question","name":"What are the 4×4, 5×5 and 6×6 game modes?","acceptedAnswer":{"@type":"Answer","text":"They are three board sizes. 4×4 is the classic challenge, 5×5 is more relaxed, and 6×6 offers the most space for long games."}},
+{"@type":"Question","name":"How does the Undo button work?","acceptedAnswer":{"@type":"Answer","text":"Undo restores the board and score from before your last move. It reverses one move at a time."}},
+{"@type":"Question","name":"How is my best score saved?","acceptedAnswer":{"@type":"Answer","text":"Your best score is stored in your browser using localStorage, so it stays after you refresh the page on the same device and browser."}},
+{"@type":"Question","name":"What happens when there are no more moves?","acceptedAnswer":{"@type":"Answer","text":"When the board is full and no tiles can merge, a Game Over screen appears with your final score and a Play Again button."}},
+{"@type":"Question","name":"How do I reach the 2048 tile?","acceptedAnswer":{"@type":"Answer","text":"Keep your largest tile in a corner, merge in a steady direction and avoid scattering small tiles across the board."}},
+{"@type":"Question","name":"Can I play the 2048 game without sound?","acceptedAnswer":{"@type":"Answer","text":"Yes. Use the speaker button at the top of the game to turn sound off or on. Your choice is remembered."}}
+]}]}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="#home">2048</a>
+
+  <!-- Hamburger button: sirf mobile par dikhta hai -->
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+  </button>
+
+  <!-- Menu ke bahar ka dark area (click karne par menu band hota hai) -->
+  <div class="menu-backdrop" id="menuBackdrop"></div>
+
+  <!-- Desktop: normal links | Mobile: right se slide menu -->
+  <nav id="mainNav" class="main-nav" aria-label="Main navigation">
+    <button class="menu-close" id="menuClose" aria-label="Close menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+    </button>
+    <a href="#home">Home</a>
+    <a href="#play">Play Game</a>
+    <a href="#how-to-play">How to Play</a>
+    <a href="#about">About Us</a>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="stars" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div id="play" class="game">
+    <div class="top">
+      <div class="logo-wrap">
+        <div class="logo" data-t="2048" role="img" aria-label="2048 logo"><span>2048</span></div>
+        <!-- EDIT THE SUBTITLE TEXT BELOW (inside the <p> tag) -->
+        <p class="subtitle" id="subtitle">Your Subtitle Here</p>
+      </div>
+      <div class="icons">
+        <button class="icon-btn" id="btnSettings" aria-label="Settings: reset best score" title="Reset best score">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+        </button>
+        <button class="icon-btn" id="btnTheme" aria-label="Toggle dark or light mode">
+          <svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <button class="icon-btn" id="btnSound" aria-label="Toggle sound" aria-pressed="true">
+          <svg viewBox="0 0 24 24"><path d="M11 5 6 9H2v6h4l5 4z"/><path class="waves" d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/><path class="mute" d="m16 9 6 6m0-6-6 6"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="scores">
+      <div class="score-card"><span>SCORE</span><b id="score">0</b></div>
+      <div class="score-card"><span>BEST SCORE</span><b id="best">0</b></div>
+    </div>
+
+    <div class="sizes" role="group" aria-label="Board size">
+      <span class="pill" id="pill"></span>
+      <button data-size="4" class="on">4×4</button>
+      <button data-size="5">5×5</button>
+      <button data-size="6">6×6</button>
+    </div>
+
+    <div class="board" id="board" aria-label="2048 game board">
+      <div class="cells" id="cells"></div>
+      <div class="tiles" id="tiles"></div>
+    </div>
+
+    <div class="actions">
+      <button class="btn undo" id="btnUndo">
+        <svg viewBox="0 0 24 24"><path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></svg>UNDO
+      </button>
+      <button class="btn restart" id="btnRestart">
+        <svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/><path d="M3 21v-5h5"/></svg>RESTART
+      </button>
+    </div>
+  </div>
+</section>
+
+<div class="content">
+<article id="how-to-play">
+  <h2>2048 Game – Play Free Online Number Puzzle Game</h2>
+
+  <h3>Introduction to the 2048 Game</h3>
+  <p>The 2048 game is one of the most popular sliding tile puzzles on the web. It is easy to learn, quick to start and surprisingly deep once you begin planning your moves. Here you can play 2048 online without downloads, accounts or fees, on a phone, tablet or computer.</p>
+
+  <h3>What Is the 2048 Puzzle Game?</h3>
+  <p>The 2048 puzzle game is a number merging game played on a square grid. Each tile shows a power of two, such as 2, 4, 8 or 16. When two tiles with the same number touch, they combine into one tile with double the value. Your goal is to create the 2048 tile, although you can keep playing afterwards to chase a higher score.</p>
+
+  <h3>How to Play 2048</h3>
+  <p>On a computer, press the arrow keys or W, A, S and D. On a touch screen, swipe in the direction you want. Every tile slides as far as it can in that direction. After each valid move, a new tile with a value of 2 or 4 appears in an empty cell. If a move changes nothing, no new tile is added.</p>
+
+  <h3>Understanding Game Rules and Tile Merging</h3>
+  <p>Only two equal tiles merge at a time, and a tile created by a merge cannot merge again during the same move. For example, a row of 2, 2, 2, 2 becomes 4, 4 after a move, not a single 8. Each merge adds the value of the new tile to your score. The game ends when the board is full and no neighbouring tiles match.</p>
+
+  <h3>Different Game Sizes: 4×4, 5×5 and 6×6</h3>
+  <p>This free 2048 game offers three square boards. The 4×4 board is the classic challenge with limited space. The 5×5 board gives you more room to build chains and is a good step for newer players. The 6×6 board allows long, relaxed sessions and large scores. Switching size starts a fresh game.</p>
+
+  <h3>Useful 2048 Tips and Strategies</h3>
+  <p>A reliable 2048 game strategy is to keep your biggest tile in one corner and never move it away unless you must. Build a descending line of tiles along one edge so merges cascade smoothly. Favour two or three directions, such as left, down and right, and use the fourth only when you are forced to. Avoid scattering small tiles, because they block future merges.</p>
+
+  <h3>How to Improve Your Best Score</h3>
+  <p>Think one or two moves ahead before you swipe. Look for moves that merge several pairs at once, and keep empty cells available as a safety buffer. If you make a mistake, use Undo to learn what went wrong. Your best score is saved in your browser, so each new game is a chance to beat your own record.</p>
+
+  <h3>Benefits of Playing Number Puzzle Games</h3>
+  <p>A number puzzle game is a relaxed way to spend a short break. Games like this reward patience, planning and pattern spotting, and they are simply enjoyable. It is a fun brain puzzle game for casual play, though it is entertainment and not a medical or educational treatment.</p>
+
+  <h3>Why Play 2048 Online?</h3>
+  <p>An online puzzle game loads instantly and works on almost any device. There is nothing to install, sessions can be as short as a minute, and the board adapts to your screen. Once the page has loaded, the game keeps working even without a connection.</p>
+</article>
+
+<section id="faq" class="faq">
+  <h2>Frequently Asked Questions</h2>
+  <div class="faq-item"><button class="q" aria-expanded="false">What is the 2048 game?</button><div class="a"><div><p>2048 is a number puzzle game where you slide tiles on a square grid and merge matching numbers to build the 2048 tile.</p></div></div></div>
+  <div class="faq-item"><button class="q" aria-expanded="false">How do I play 2048 online?</button><div class="a"><div><p>Use the arrow keys or W, A, S, D on a computer, or swipe on a touch screen. Tiles with the same number merge when they collide.</p></div></div></div>
+  <div class="faq-item"><button class="q" aria-expanded="false">Is the 2048 game free?</button><div class="a"><div><p>Yes. The game is free to play in your browser with no download or sign-up.</p></div></div></div>
+  <div class="faq-item"><button class="q" aria-expanded="false">Can I play 2048 on my mobile phone?</button><div class="a"><div><p>Yes. The board fits your screen and responds to swipe gestures in all four directions.</p></div></div></div>
+  <div class="faq-item"><button class="q" aria-expanded="false">What are the 4×4, 5×5 and 6×6 game modes?</button><div class="a"><div><p>They are three board sizes. 4×4 is the classic challenge, 5×5 is more relaxed, and 6×6 offers the most space for long games.</p></div></div></div>
+  <div class="faq-item"><button class="q" aria-expanded="false">How does the Undo button work?</button><div class="a"><div><p>Undo restores the board and score from before your last move. It reverses one move at a time.</p></div></div></div>
+  <div class="faq-item"><button class="q" aria-expanded="false">How is my best score saved?</button><div class="a"><div><p>Your best score is stored in your browser using localStorage, so it stays after you refresh the page on the same device and browser.</p></div></div></div>
+  <div class="faq-item"><button class="q" aria-expanded="false">What happens when there are no more moves?</button><div class="a"><div><p>When the board is full and no tiles can merge, a Game Over screen appears with your final score and a Play Again button.</p></div></div></div>
+  <div class="faq-item"><button class="q" aria-expanded="false">How do I reach the 2048 tile?</button><div class="a"><div><p>Keep your largest tile in a corner, merge in a steady direction and avoid scattering small tiles across the board.</p></div></div></div>
+  <div class="faq-item"><button class="q" aria-expanded="false">Can I play the 2048 game without sound?</button><div class="a"><div><p>Yes. Use the speaker button at the top of the game to turn sound off or on. Your choice is remembered.</p></div></div></div>
+</section>
+
+<section id="about" class="info">
+</section>
+</div>
+</main>
+
+<footer class="footer">
+  <div class="footer-in">
+    <strong>2048 Game</strong>
+    <p>A free online number puzzle game with 4×4, 5×5 and 6×6 square boards.</p>
+    <nav aria-label="Footer navigation">
+      <a href="#home">Home</a><a href="#about">About Us</a><a href="#contact">Contact Us</a>
+      <a href="#privacy">Privacy Policy</a><a href="#terms">Terms &amp; Conditions</a><a href="#disclaimer">Disclaimer</a>
+    </nav>
+    <small>© <span id="year">2026</span> 2048 Game. All rights reserved.</small>
+  </div>
+</footer>
+
+<!-- Game Over / You Win overlay -->
+<div class="overlay" id="overlay" hidden>
+  <div class="confetti" id="confetti" aria-hidden="true"></div>
+  <div class="modal">
+    <h2 id="ovTitle">GAME OVER</h2>
+    <p>Final score</p><b id="ovScore">0</b>
+    <div class="ov-actions">
+      <button class="btn restart" id="btnAgain">PLAY AGAIN</button>
+      <button class="btn undo" id="btnContinue" hidden>CONTINUE</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
