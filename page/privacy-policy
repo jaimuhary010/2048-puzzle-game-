@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy | [Your Game Name] – Free 2048 Puzzle Game</title>
+<meta name="description" content="Privacy Policy for [Your Game Name], a free online 2048 puzzle game. Learn what data we collect, how cookies and Google AdSense work, and how to control your privacy choices.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://[yourdomain.com]/privacy-policy">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Privacy Policy | [Your Game Name]">
+<meta property="og:description" content="How [Your Game Name] handles data, cookies and advertising, and how you can control your privacy.">
+<meta property="og:url" content="https://[yourdomain.com]/privacy-policy">
+<meta name="twitter:card" content="summary">
+
+<!-- Structured data: helps search engines, answer engines and AI assistants understand this page -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://[yourdomain.com]/privacy-policy#webpage",
+      "url": "https://[yourdomain.com]/privacy-policy",
+      "name": "Privacy Policy – [Your Game Name]",
+      "description": "Privacy Policy for [Your Game Name], a free online 2048 puzzle game.",
+      "inLanguage": "en",
+      "dateModified": "2026-12-13",
+      "isPartOf": { "@type": "WebSite", "name": "[Your Game Name]", "url": "https://[yourdomain.com]" },
+      "publisher": { "@type": "Organization", "name": "[Your Company / Your Name]", "url": "https://[yourdomain.com]", "email": "[contact@yourdomain.com]" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://[yourdomain.com]" },
+        { "@type": "ListItem", "position": 2, "name": "Privacy Policy", "item": "https://[yourdomain.com]/privacy-policy" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does [Your Game Name] collect personal information?",
+          "acceptedAnswer": { "@type": "Answer", "text": "We do not ask you to create an account or give your name. We automatically collect limited technical data such as IP address, device and browser type, and pages visited. Our advertising and analytics partners may also use cookies." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does [Your Game Name] use cookies?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. We use cookies and local storage to save your score and settings, measure traffic, and show ads, including ads from Google AdSense." }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I opt out of personalized ads?",
+          "acceptedAnswer": { "@type": "Answer", "text": "You can opt out of personalized advertising in Google Ads Settings at adssettings.google.com, or at aboutads.info. You can also change your cookie choices in your browser or in our consent banner." }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you sell my personal data?",
+          "acceptedAnswer": { "@type": "Answer", "text": "We do not sell your personal information for money. Advertising cookies from partners may count as sharing under some laws, and you can opt out as explained in this policy." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the game safe for children?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The game is general-audience and contains no gambling or adult content. We do not knowingly collect personal information from children under 13, and we do not direct the site to children." }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I contact you about privacy?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Email [contact@yourdomain.com]." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+  :root{
+    --bg:#f7f8fb; --surface:#ffffff; --text:#1d2433; --muted:#566074;
+    --accent:#e8602c; --accent-ink:#ffffff; --line:#dde1ea; --tile:#fdf0e8;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#14171f; --surface:#1c2029; --text:#e8ebf2; --muted:#a2abbd;
+      --accent:#ff8a57; --accent-ink:#14171f; --line:#2c3240; --tile:#2a2320;
+      color-scheme: dark;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);font:17px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+  a{color:var(--accent)}
+  a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  header.site{background:var(--surface);border-bottom:1px solid var(--line)}
+  .wrap{max-width:820px;margin:0 auto;padding:0 20px}
+  header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+  .brand{font-weight:800;font-size:1.15rem;text-decoration:none;color:var(--text)}
+  .brand span{display:inline-block;background:var(--accent);color:var(--accent-ink);padding:1px 9px;border-radius:6px;margin-right:6px}
+  nav a{margin-left:14px;font-size:.95rem;text-decoration:none;color:var(--muted)}
+  nav a:hover{color:var(--accent)}
+  main{padding:32px 0 56px}
+  h1{font-size:clamp(1.8rem,5vw,2.4rem);line-height:1.2;margin:0 0 8px}
+  h2{font-size:1.35rem;margin:36px 0 8px;line-height:1.3;scroll-margin-top:16px}
+  h3{font-size:1.05rem;margin:20px 0 4px}
+  p{margin:0 0 14px}
+  ul{margin:0 0 14px;padding-left:22px}
+  li{margin-bottom:6px}
+  .meta{color:var(--muted);font-size:.92rem;margin-bottom:20px}
+  .summary{background:var(--tile);border-left:5px solid var(--accent);padding:14px 18px;border-radius:8px;margin:18px 0}
+  .summary p{margin:0}
+  .toc{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 20px;margin:20px 0}
+  .toc ol{margin:6px 0 0;padding-left:20px;columns:2;column-gap:28px}
+  @media (max-width:600px){.toc ol{columns:1}}
+  .scroll{overflow-x:auto;margin:0 0 16px}
+  table{border-collapse:collapse;width:100%;min-width:520px;background:var(--surface)}
+  th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top;font-size:.95rem}
+  th{background:var(--tile)}
+  .faq details{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 16px;margin-bottom:10px}
+  .faq summary{cursor:pointer;font-weight:600}
+  .faq details[open] summary{margin-bottom:6px}
+  footer{border-top:1px solid var(--line);background:var(--surface);padding:22px 0;color:var(--muted);font-size:.92rem}
+  footer a{margin-right:14px}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="/"><span>2048</span>[Your Game Name]</a>
+    <nav aria-label="Main">
+      <a href="/">Play</a>
+      <a href="/terms-and-conditions">Terms</a>
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<article class="wrap" itemscope itemtype="https://schema.org/WebPage">
+
+  <h1 itemprop="name">Privacy Policy</h1>
+  <p class="meta">Last updated: <time datetime="2026-12-13" itemprop="dateModified">December 13, 2026</time> · Applies to <strong>https://[yourdomain.com]</strong></p>
+
+  <div class="summary">
+    <p><strong>Quick summary:</strong> You can play [Your Game Name] without creating an account. Your best score and settings stay on your own device. We use cookies and similar technologies for analytics and for advertising, including Google AdSense. We do not sell your personal information for money. You can opt out of personalized ads and contact us to use your privacy rights at any time.</p>
+  </div>
+
+  <nav class="toc" aria-label="Table of contents">
+    <strong>On this page</strong>
+    <ol>
+      <li><a href="#who">Who we are</a></li>
+      <li><a href="#collect">Information we collect</a></li>
+      <li><a href="#use">How we use information</a></li>
+      <li><a href="#legal">Legal bases (GDPR)</a></li>
+      <li><a href="#cookies">Cookies and local storage</a></li>
+      <li><a href="#ads">Advertising and Google AdSense</a></li>
+      <li><a href="#analytics">Analytics</a></li>
+      <li><a href="#sharing">Sharing information</a></li>
+      <li><a href="#transfers">International transfers</a></li>
+      <li><a href="#retention">Data retention</a></li>
+      <li><a href="#rights">Your privacy rights</a></li>
+      <li><a href="#us">US state privacy rights</a></li>
+      <li><a href="#children">Children's privacy</a></li>
+      <li><a href="#security">Security</a></li>
+      <li><a href="#changes">Changes to this policy</a></li>
+      <li><a href="#faq">Frequently asked questions</a></li>
+      <li><a href="#contact">Contact us</a></li>
+    </ol>
+  </nav>
+
+  <section id="who">
+    <h2>1. Who we are</h2>
+    <p>[Your Game Name] ("we", "us", "our") is a free online 2048 puzzle game operated by [Your Company / Your Name], [City, Country]. We are the data controller for information collected through https://[yourdomain.com] (the "Site"). This policy explains what we collect, why, and the choices you have. It should be read together with our <a href="/terms-and-conditions">Terms and Conditions</a>.</p>
+  </section>
+
+  <section id="collect">
+    <h2>2. Information we collect</h2>
+    <p>We keep data collection to a minimum. You do not need an account to play.</p>
+
+    <h3>Information collected automatically</h3>
+    <ul>
+      <li><strong>Device and browser data:</strong> browser type and version, operating system, device type, screen size and language.</li>
+      <li><strong>Usage data:</strong> pages viewed, time on the Site, referring website, game sessions and general interactions.</li>
+      <li><strong>Network data:</strong> IP address and approximate location (such as country or city) derived from it.</li>
+      <li><strong>Cookie and device identifiers:</strong> set by us and by our analytics and advertising partners.</li>
+    </ul>
+
+    <h3>Information stored on your device</h3>
+    <p>Your best score, current game board and settings (such as theme or sound) are stored in your browser's local storage. This data stays on your device and is not sent to our servers unless we tell you otherwise.</p>
+
+    <h3>Information you choose to give us</h3>
+    <p>If you contact us by email or a contact form, we receive your name, email address and message so we can reply.</p>
+
+    <p>We do not knowingly collect sensitive personal information such as health, financial or government ID data.</p>
+  </section>
+
+  <section id="use">
+    <h2>3. How we use information</h2>
+    <ul>
+      <li>To run the game, save your progress and keep the Site working properly.</li>
+      <li>To understand how the Site is used and improve gameplay, speed and design.</li>
+      <li>To show and measure advertising that keeps the game free.</li>
+      <li>To detect fraud, invalid ad clicks, abuse and security problems.</li>
+      <li>To answer your questions and requests.</li>
+      <li>To meet legal obligations.</li>
+    </ul>
+  </section>
+
+  <section id="legal">
+    <h2>4. Legal bases for processing (EEA, UK and Switzerland)</h2>
+    <p>If you are in the European Economic Area, the United Kingdom or Switzerland, we rely on these legal bases:</p>
+    <ul>
+      <li><strong>Consent:</strong> for non-essential cookies, personalized advertising and similar technologies. You can withdraw consent at any time.</li>
+      <li><strong>Legitimate interests:</strong> to keep the Site secure, prevent fraud and understand basic usage, where this does not override your rights.</li>
+      <li><strong>Legal obligation:</strong> where the law requires us to keep or share information.</li>
+    </ul>
+  </section>
+
+  <section id="cookies">
+    <h2>5. Cookies and local storage</h2>
+    <p>Cookies are small files placed on your device. We use the following categories:</p>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Type</th><th>Purpose</th><th>Examples</th></tr></thead>
+        <tbody>
+          <tr><td>Essential</td><td>Save game progress, settings and your cookie choices.</td><td>Local storage, consent cookie</td></tr>
+          <tr><td>Analytics</td><td>Measure traffic and understand how the Site is used.</td><td>Google Analytics</td></tr>
+          <tr><td>Advertising</td><td>Show, limit and measure ads and prevent invalid activity.</td><td>Google AdSense and its partners</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>You can block or delete cookies in your browser settings, and you can change your choices at any time using our cookie banner or the "Cookie settings" link in the footer [add this link if you use a consent tool]. If you block cookies, the game may still work, but saved scores and settings may be lost.</p>
+  </section>
+
+  <section id="ads">
+    <h2>6. Advertising and Google AdSense</h2>
+    <p>We use third-party advertising partners, including Google AdSense, to display ads on the Site.</p>
+    <ul>
+      <li>Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this Site or other websites.</li>
+      <li>Google's use of advertising cookies enables it and its partners to serve ads to you based on your visit to this Site and/or other sites on the Internet.</li>
+      <li>Google may use identifiers such as cookies, mobile advertising IDs and your IP address to show ads, limit how often you see an ad, measure performance and detect fraud.</li>
+      <li>You can opt out of personalized advertising by visiting <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">Google Ads Settings</a>.</li>
+      <li>You can opt out of some third-party vendors' use of cookies for personalized advertising at <a href="https://www.aboutads.info" target="_blank" rel="noopener noreferrer">www.aboutads.info</a>, or via the <a href="https://optout.networkadvertising.org" target="_blank" rel="noopener noreferrer">Network Advertising Initiative opt-out page</a>.</li>
+      <li>To learn how Google uses information from sites that use its services, see <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use our services</a>.</li>
+      <li>In the EEA, the UK and Switzerland, we ask for your consent before using cookies for personalized ads. If you do not consent, you may still see non-personalized ads.</li>
+    </ul>
+    <p>Other ad partners may place their own cookies on your device. We do not control their technologies. Please read their privacy policies for details.</p>
+  </section>
+
+  <section id="analytics">
+    <h2>7. Analytics</h2>
+    <p>We use Google Analytics [edit or remove if you use a different tool] to understand traffic and improve the game. Google Analytics collects data such as pages visited, device type and approximate location. You can opt out by installing the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">Google Analytics Opt-out Browser Add-on</a>.</p>
+  </section>
+
+  <section id="sharing">
+    <h2>8. Sharing information</h2>
+    <p>We do not sell your personal information for money. We share limited information only with:</p>
+    <ul>
+      <li><strong>Service providers</strong> that host the Site, provide analytics, deliver ads or help us keep the Site secure.</li>
+      <li><strong>Advertising partners</strong> such as Google, through cookies and identifiers as described above.</li>
+      <li><strong>Authorities or other parties</strong> where required by law, to protect our rights, or in a business transfer such as a merger or sale.</li>
+    </ul>
+  </section>
+
+  <section id="transfers">
+    <h2>9. International data transfers</h2>
+    <p>Our service providers and partners may process data in countries other than yours, including the United States. Where required, we rely on safeguards such as Standard Contractual Clauses or the provider's certification under approved data transfer frameworks.</p>
+  </section>
+
+  <section id="retention">
+    <h2>10. Data retention</h2>
+    <p>We keep information only as long as needed for the purposes in this policy. Server logs are normally kept for [e.g., 30–90] days. Analytics data is kept for [e.g., 14–26] months. Emails you send us are kept as long as needed to handle your request. Local storage and cookies stay on your device until you delete them or they expire.</p>
+  </section>
+
+  <section id="rights">
+    <h2>11. Your privacy rights</h2>
+    <p>Depending on where you live, you may have the right to:</p>
+    <ul>
+      <li>Access the personal information we hold about you.</li>
+      <li>Correct or delete your personal information.</li>
+      <li>Object to or restrict certain processing.</li>
+      <li>Withdraw consent at any time (this does not affect earlier processing).</li>
+      <li>Receive your data in a portable format.</li>
+      <li>Complain to your local data protection authority.</li>
+    </ul>
+    <p>To use these rights, email <a href="mailto:[contact@yourdomain.com]">[contact@yourdomain.com]</a>. We may need to verify your identity first. Because we do not keep accounts, we may be unable to link cookie data to you without extra information from you.</p>
+  </section>
+
+  <section id="us">
+    <h2>12. US state privacy rights (California and others)</h2>
+    <p>Residents of California, Colorado, Connecticut, Virginia, Utah, Texas and other US states with privacy laws may have the right to know, access, correct and delete their personal information, and to opt out of the "sale" or "sharing" of personal information for targeted advertising.</p>
+    <ul>
+      <li>We do not sell personal information for money. Some laws treat advertising cookies as "sharing" or "sale". You can opt out through our cookie settings, <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">Google Ads Settings</a>, or by using a browser that sends a Global Privacy Control (GPC) signal, which we honor where required.</li>
+      <li>We will not discriminate against you for using your privacy rights.</li>
+      <li>You may use an authorized agent to make a request on your behalf.</li>
+    </ul>
+    <p>To make a request, email <a href="mailto:[contact@yourdomain.com]">[contact@yourdomain.com]</a>.</p>
+  </section>
+
+  <section id="children">
+    <h2>13. Children's privacy</h2>
+    <p>The Site is a general-audience game and is not directed to children under 13 (or under 16 in some regions). We do not knowingly collect personal information from children. If you believe a child has given us personal information, email us and we will delete it. Please note that ads on the Site are served by third parties and are intended for a general audience.</p>
+  </section>
+
+  <section id="security">
+    <h2>14. Security</h2>
+    <p>We use reasonable technical and organizational measures, including HTTPS encryption, to protect information. No method of transmission or storage is completely secure, so we cannot guarantee absolute security.</p>
+  </section>
+
+  <section id="changes">
+    <h2>15. Changes to this policy</h2>
+    <p>We may update this policy from time to time. When we do, we will change the "Last updated" date at the top of this page and, if changes are significant, add a notice on the Site.</p>
+  </section>
+
+  <section id="faq" class="faq">
+    <h2>16. Frequently asked questions</h2>
+    <details>
+      <summary>Does [Your Game Name] collect personal information?</summary>
+      <p>We do not ask for an account, name or password. We automatically collect limited technical data, and our analytics and ad partners may use cookies.</p>
+    </details>
+    <details>
+      <summary>Where is my score saved?</summ
