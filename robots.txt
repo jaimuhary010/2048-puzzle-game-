@@ -1,4 +1,4 @@
-# robots.txt for https://www.2048game.lol
+# robots.txt for https://www.2048game.lol/
 # Allow all crawlers (search engines, Google AdSense crawler, AI search bots)
 User-agent: *
 Allow: /
