@@ -15,18 +15,18 @@ Key facts:
 ## Main pages
 
 - [Play 2048](https://www.2048game.lol/): The playable game, with a short guide on how to play and tips to win
-- [About Us](https://[yourdomain.com]/about): Who made the game, how to play 2048 step by step, winning tips, and how the site stays free
+- [About Us](https://www.2048game.lol/about-us.html): Who made the game, how to play 2048 step by step, winning tips, and how the site stays free
 
 ## Policies and legal
 
-- [Privacy Policy](https://[yourdomain.com]/privacy-policy): What data is collected, cookies, Google AdSense and Google Analytics use, opt-out options, GDPR and US state privacy rights
-- [Terms and Conditions](https://[yourdomain.com]/terms-and-conditions): Rules for using the site, acceptable use, advertising, intellectual property
-- [Disclaimer](https://[yourdomain.com]/disclaimer): Entertainment-only notice, no gambling, no affiliation with the original 2048, ad and liability disclaimers
+- [Privacy Policy](https://www.2048game.lol/privacy-policy.html): What data is collected, cookies, Google AdSense and Google Analytics use, opt-out options, GDPR and US state privacy rights
+- [Terms and Conditions](https://www.2048game.lol/terms.html): Rules for using the site, acceptable use, advertising, intellectual property
+- [Disclaimer](https://www.2048game.lol/disclaimer.html): Entertainment-only notice, no gambling, no affiliation with the original 2048, ad and liability disclaimers
 
 ## Contact
 
-- [Contact Us](https://[yourdomain.com]/contact): Email, contact form, support hours, bug reports, privacy requests and partnership enquiries
+- [Contact Us](https://www.2048gane.lol/contact-us.html): Email, contact form, support hours, bug reports, privacy requests and partnership enquiries
 
 ## Optional
 
-- [Sitemap](https://[yourdomain.com]/sitemap.xml): Full list of indexable pages
+- [Sitemap](https://www.2048game.lol/sitemap.xml): Full list of indexable pages
