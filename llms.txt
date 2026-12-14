@@ -1,0 +1,32 @@
+# [2048 puzzle game]
+
+> [2048 puzzle game] is a free online 2048 puzzle game that runs in any web browser on phone or desktop. Players slide numbered tiles on a 4x4 grid and merge matching tiles to reach the 2048 tile. It needs no download, no account and no real money. The site is supported by advertising, including Google AdSense.
+
+Key facts:
+- Type: free, single-player, skill-based number puzzle (no gambling, no real-money play, no cash prizes)
+- Platforms: any modern web browser (desktop, tablet, mobile)
+- Controls: arrow keys on a computer, swipe on a phone
+- Language: English
+- Owner: [Your Company / Your Name], [City, Country]
+- Contact: [contact@yourdomain.com]
+- Inspiration: independent game inspired by the open-source 2048 concept by Gabriele Cirulli; not affiliated with the original author
+- Last updated: 2026-12-13
+
+## Main pages
+
+- [Play 2048](https://[yourdomain.com]/): The playable game, with a short guide on how to play and tips to win
+- [About Us](https://[yourdomain.com]/about): Who made the game, how to play 2048 step by step, winning tips, and how the site stays free
+
+## Policies and legal
+
+- [Privacy Policy](https://[yourdomain.com]/privacy-policy): What data is collected, cookies, Google AdSense and Google Analytics use, opt-out options, GDPR and US state privacy rights
+- [Terms and Conditions](https://[yourdomain.com]/terms-and-conditions): Rules for using the site, acceptable use, advertising, intellectual property
+- [Disclaimer](https://[yourdomain.com]/disclaimer): Entertainment-only notice, no gambling, no affiliation with the original 2048, ad and liability disclaimers
+
+## Contact
+
+- [Contact Us](https://[yourdomain.com]/contact): Email, contact form, support hours, bug reports, privacy requests and partnership enquiries
+
+## Optional
+
+- [Sitemap](https://[yourdomain.com]/sitemap.xml): Full list of indexable pages
