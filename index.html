@@ -170,7 +170,7 @@
     <p>A free online number puzzle game with 4×4, 5×5 and 6×6 square boards.</p>
     <nav aria-label="Footer navigation">
       <a href="#home">Home</a><a href="about-us.html">About Us</a><a href="contact-us.html">Contact Us</a>
-      <a href="pravacy-policy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="desclaimer.html">Disclaimer</a>
+      <a href="privacy-policy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="disclaimer.html">Disclaimer</a>
     </nav>
     <small>© <span id="year">2026</span> 2048 Game. All rights reserved.</small>
   </div>
@@ -198,7 +198,15 @@
     </div>
   </div>
   </div>
-
+<div id="confirmModal" class="cm-overlay" hidden>
+  <div class="cm-box">
+    <p id="confirmText"></p>
+    <div class="cm-actions">
+      <button id="confirmNo">Cancel</button>
+      <button id="confirmYes">OK</button>
+    </div>
+  </div>
+</div>
 <script src="script.js"></script>
 </body>
 </html>
