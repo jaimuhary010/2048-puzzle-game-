@@ -125,6 +125,18 @@
     }
     return false;
   }
+  
+function customConfirm(msg, yesLabel = 'OK') {
+  return new Promise(resolve => {
+    const m = $('#confirmModal');
+    $('#confirmText').textContent = msg;
+    $('#confirmYes').textContent = yesLabel;
+    m.hidden = false;
+    const close = r => { m.hidden = true; resolve(r); };
+    async function restart(force) {
+  if (!force && score > 0 && !over && !(await customConfirm('Restart the current game?', 'Restart'))) return;
+  hideOverlay(); init(n);
+    }
 
   // ---------- Undo / Restart ----------
   function undo() {
@@ -186,10 +198,10 @@
   board.addEventListener('touchend', e => {
     if (sx == null) return;
     const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
-    if (Math.max(Math.abs(dx), Math.abs(dy)) > 24) move(Math.abs(dx) > Math.abs(dy) ? (dx > 0 ? 'right' : 'left') : (dy > 0 ? 'down' : 'up'));
-    sx = null;
-  }, { passive: true });
-  board.addEventListener('touchmove', e => e.preventDefault(), { passive: false });
+     $('#btnSettings').addEventListener('click', async () => {
+  audio(); sfx.click();
+  if (await customConfirm('Reset your best score to 0?', 'Reset')) { best = 0; store.set('best2048', 0); updateUI(); }
+});
 
   document.querySelectorAll('.sizes button').forEach(b => b.addEventListener('click', () => { audio(); sfx.click(); setSize(+b.dataset.size); }));
   $('#btnUndo').addEventListener('click', () => { audio(); sfx.click(); undo(); });
