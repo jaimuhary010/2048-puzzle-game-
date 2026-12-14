@@ -1,0 +1,10 @@
+# robots.txt for https://[yourdomain.com]
+# Allow all crawlers (search engines, Google AdSense crawler, AI search bots)
+User-agent: *
+Allow: /
+
+# Google AdSense crawler must be able to read your pages to show relevant ads
+User-agent: Mediapartners-Google
+Allow: /
+
+Sitemap: https://[yourdomain.com]/sitemap.xml
