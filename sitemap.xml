@@ -1,34 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
 
   <!-- Home page (the game) -->
   <url>
-    <loc>https://[yourdomain.com]/</loc>
+    <loc>https://www.2048game.lol/</loc>
     <lastmod>2026-12-13</lastmod>
   </url>
 
   <url>
-    <loc>https://[yourdomain.com]/about</loc>
+    <loc>https://www.2048game.lol/about-us.html</loc>
     <lastmod>2026-12-13</lastmod>
   </url>
 
   <url>
-    <loc>https://[yourdomain.com]/contact</loc>
+    <loc>https://www.2048game.lol/contact-us.html/</loc>
     <lastmod>2026-12-13</lastmod>
   </url>
 
   <url>
-    <loc>https://[yourdomain.com]/privacy-policy</loc>
+    <loc>https://www.2048game.lol/privacy-policy.html</loc>
     <lastmod>2026-12-13</lastmod>
   </url>
 
   <url>
-    <loc>https://[yourdomain.com]/terms-and-conditions</loc>
+    <loc>https://www.2048game/terms.html</loc>
     <lastmod>2026-12-13</lastmod>
   </url>
 
   <url>
-    <loc>https://[yourdomain.com]/disclaimer</loc>
+    <loc>https://www.2048game.lol/disclaimer.html</loc>
     <lastmod>2026-12-13</lastmod>
   </url>
 
