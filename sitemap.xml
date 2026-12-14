@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Home page (the game) -->
+  <url>
+    <loc>https://[yourdomain.com]/</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+
+  <url>
+    <loc>https://[yourdomain.com]/about</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+
+  <url>
+    <loc>https://[yourdomain.com]/contact</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+
+  <url>
+    <loc>https://[yourdomain.com]/privacy-policy</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+
+  <url>
+    <loc>https://[yourdomain.com]/terms-and-conditions</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+
+  <url>
+    <loc>https://[yourdomain.com]/disclaimer</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+
+</urlset>
