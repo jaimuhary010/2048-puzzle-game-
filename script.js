@@ -126,17 +126,17 @@
     return false;
   }
   
-function customConfirm(msg, yesLabel = 'OK') {
-  return new Promise(resolve => {
-    const m = $('#confirmModal');
-    $('#confirmText').textContent = msg;
-    $('#confirmYes').textContent = yesLabel;
-    m.hidden = false;
-    const close = r => { m.hidden = true; resolve(r); };
-    async function restart(force) {
-  if (!force && score > 0 && !over && !(await customConfirm('Restart the current game?', 'Restart'))) return;
-  hideOverlay(); init(n);
-    }
+  function customConfirm(msg, yesLabel = 'OK') {
+    return new Promise(resolve => {
+      const m = $('#confirmModal');
+      $('#confirmText').textContent = msg;
+      $('#confirmYes').textContent = yesLabel;
+      m.hidden = false;
+      const close = r => { m.hidden = true; resolve(r); };
+      $('#confirmYes').onclick = () => close(true);
+      $('#confirmNo').onclick = () => close(false);
+    });
+  }
 
   // ---------- Undo / Restart ----------
   function undo() {
@@ -145,10 +145,10 @@ function customConfirm(msg, yesLabel = 'OK') {
     grid = hist.snap.map((row, r) => row.map((v, c) => (v ? makeTile(v, r, c, false) : null)));
     score = hist.score; hist = null; updateUI();
   }
-  function restart(force) {
-    if (!force && score > 0 && !over && !confirm('Restart the current game?')) return;
+    async function restart(force) {
+    if (!force && score > 0 && !over && !(await customConfirm('Restart the current game?', 'Restart'))) return;
     hideOverlay(); init(n);
-  }
+    }
 
   // ---------- UI ----------
   function updateUI() {
@@ -198,10 +198,10 @@ function customConfirm(msg, yesLabel = 'OK') {
   board.addEventListener('touchend', e => {
     if (sx == null) return;
     const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
-     $('#btnSettings').addEventListener('click', async () => {
-  audio(); sfx.click();
-  if (await customConfirm('Reset your best score to 0?', 'Reset')) { best = 0; store.set('best2048', 0); updateUI(); }
-});
+    if (Math.max(Math.abs(dx), Math.abs(dy)) > 24) move(Math.abs(dx) > Math.abs(dy) ? (dx > 0 ? 'right' : 'left') : (dy > 0 ? 'down' : 'up'));
+    sx = null;
+  }, { passive: true });
+  board.addEventListener('touchmove', e => e.preventDefault(), { passive: false });
 
   document.querySelectorAll('.sizes button').forEach(b => b.addEventListener('click', () => { audio(); sfx.click(); setSize(+b.dataset.size); }));
   $('#btnUndo').addEventListener('click', () => { audio(); sfx.click(); undo(); });
@@ -210,9 +210,9 @@ function customConfirm(msg, yesLabel = 'OK') {
   $('#btnContinue').addEventListener('click', () => { sfx.click(); keepPlaying = true; hideOverlay(); });
   $('#btnSound').addEventListener('click', () => { audio(); soundOn = !soundOn; store.set('sound2048', soundOn ? 'on' : 'off'); applySound(); sfx.click(); });
   $('#btnTheme').addEventListener('click', () => { audio(); sfx.click(); dark = !dark; store.set('theme2048', dark ? 'dark' : 'light'); applyTheme(); });
-  $('#btnSettings').addEventListener('click', () => {
+    $('#btnSettings').addEventListener('click', async () => {
     audio(); sfx.click();
-    if (confirm('Reset your best score to 0?')) { best = 0; store.set('best2048', 0); updateUI(); }
+    if (await customConfirm('Reset your best score to 0?', 'Reset')) { best = 0; store.set('best2048', 0); updateUI(); }
   });
   // FAQ accordion
   document.querySelectorAll('.faq .q').forEach(q => q.addEventListener('click', () => {
