@@ -126,7 +126,7 @@ button{font:inherit;cursor:pointer;color:inherit}
 .btn svg{width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
 .btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.95)}
 .undo{background:var(--panel);border:2.5px solid var(--text);color:var(--muted)}
-.restart{background:var(--panel);border:2.5px solid var (--text);color:var(--muted)}
+.restart{background:var(--panel);border:2.5px solid var(--text);color:var(--muted)}
 
 /* ===== Content: article, FAQ, info ===== */
 .content{width:min(92vw,860px);margin:0 auto;padding:30px 0 50px}
