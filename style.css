@@ -178,3 +178,13 @@ article p,.info p{font-size:1.05rem;color:var(--text);opacity:.88}
 #confirmYes{background:#6c4cf1;color:#fff}
 body.dark .cm-box{background:#2a2a3a;color:#fff}
 body.dark #confirmNo{background:#444;color:#fff}
+
+h1.logo { margin: 0; }
+.logo .sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  overflow: hidden !important;
+  clip-path: inset(50%) !important;
+  white-space: nowrap !important;
+}
