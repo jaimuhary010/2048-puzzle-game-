@@ -15,6 +15,7 @@ Key facts:
 ## Main pages
 
 - [Play 2048](https://www.2048game.lol/): The playable game, with a short guide on how to play and tips to win
+- [Cupcake 2048](https://www.2048game.lol/cupcake.html): A cute cupcake-themed version of 2048. Merge matching cupcakes to evolve them into bigger, fancier cupcakes and reach the ultimate rainbow cupcake. Free to play in the browser, no download, works on mobile and desktop.
 - [About Us](https://www.2048game.lol/about-us.html): Who made the game, how to play 2048 step by step, winning tips, and how the site stays free
 
 ## Policies and legal
